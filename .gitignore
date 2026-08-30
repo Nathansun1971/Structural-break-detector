@@ -1,0 +1,27 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+env/
+.env
+
+# Competition data and generated heavy artifacts
+data/
+*.parquet
+*.csv
+prediction/
+diagnostics_current_model/
+tmp/
+
+# CrunchDAO local credentials
+.crunchdao/
+**/.crunchdao/
+
+# Local-only archives and exports
+output/
+*.zip
+
